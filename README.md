@@ -1,14 +1,3 @@
-![Israel](assets/img/We_stand_with_Israel.jpg "Israel")
-
-Israel is under a brutal attack from Gaza on multiple fronts. 
-Hundreds of innocent civilians were murdered and kidnapped from their own homes. Hundreds are still missing.
-
-I won't share any gore or horrific photos here. But know things are very bad right now. Here's [a short video that summarize the situation](https://www.youtube.com/watch?v=NCUsb621ELE).
-
-Please support Israel in these dark times.
-
-![GeonBit.UI](assets/img/GeonBitUI-sm.png "GeonBit.UI")
-
 # GeonBit.UI
 
 UI extension for MonoGame-based projects by Ronen Ness.
